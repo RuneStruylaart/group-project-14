@@ -210,9 +210,9 @@ See the report for the full interpretation and limitations.
 
 ## References
 
-- Centers for Disease Control and Prevention, National Center for Health Statistics. (2024).
-  *National Health and Nutrition Examination Survey 2021–2023* [Data set].
-  https://wwwn.cdc.gov/nchs/nhanes/
+- Centers for Disease Control and Prevention. (2024). *NHANES questionnaires, datasets, and
+  related documentation: August 2021–August 2023* [Data set]. National Center for Health
+  Statistics. https://wwwn.cdc.gov/nchs/nhanes/ContinuousNhanes/default.aspx?Cycle=2021-2023
 - Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). Array programming with
   NumPy. *Nature, 585*(7825), 357–362. https://doi.org/10.1038/s41586-020-2649-2
 - Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. *Computing in Science &
