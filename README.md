@@ -213,18 +213,10 @@ See the report for the full interpretation and limitations.
 - Centers for Disease Control and Prevention. (2024). *NHANES questionnaires, datasets, and
   related documentation: August 2021–August 2023* [Data set]. National Center for Health
   Statistics. https://wwwn.cdc.gov/nchs/nhanes/ContinuousNhanes/default.aspx?Cycle=2021-2023
-- Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). Array programming with
-  NumPy. *Nature, 585*(7825), 357–362. https://doi.org/10.1038/s41586-020-2649-2
-- Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. *Computing in Science &
-  Engineering, 9*(3), 90–95. https://doi.org/10.1109/MCSE.2007.55
-- McInnes, L., Healy, J., & Melville, J. (2018). UMAP: Uniform manifold approximation and
-  projection for dimension reduction. *arXiv:1802.03426*.
-- McKinney, W. (2010). Data structures for statistical computing in Python. *Proceedings of
-  the 9th Python in Science Conference*, 56–61. https://doi.org/10.25080/Majora-92bf1922-00a
-- Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python.
-  *Journal of Machine Learning Research, 12*, 2825–2830.
-- Seabold, S., & Perktold, J. (2010). Statsmodels: Econometric and statistical modeling
-  with Python. *Proceedings of the 9th Python in Science Conference*, 92–96.
-  https://doi.org/10.25080/Majora-92bf1922-011
-- Waskom, M. L. (2021). seaborn: Statistical data visualization. *Journal of Open Source
-  Software, 6*(60), Article 3021. https://doi.org/10.21105/joss.03021
+- Harris, C. R., Millman, K. J., van der Walt, S. J., Gommers, R., Virtanen, P., Cournapeau, D., Wieser, E., Taylor, J., Berg, S., Smith, N. J., Kern, R., Picus, M., Hoyer, S., Van Kerkwijk, M. H., Brett, M., Haldane, A., Del Río, J. F., Wiebe, M., Peterson, P., … Oliphant, T. E. (2020). Array programming with NumPy. Nature, 585(7825), 357–362. https://doi.org/10.1038/s41586-020-2649-2
+- Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. Computing in Science & Engineering, 9(3), 90–95. https://doi.org/10.1109/MCSE.2007.55
+- McInnes, L., Healy, J., & Melville, J. (2018). UMAP: Uniform manifold approximation and projection for dimension reduction (Version 3). arXiv. https://doi.org/10.48550/ARXIV.1802.03426
+- McKinney, W. (2010). Data structures for statistical computing in Python. In S. van der Walt & J. Millman (Eds.), Proceedings of the 9th Python in Science Conference (pp. 56–61). https://doi.org/10.25080/Majora-92bf1922-00a
+- Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. Journal of Machine Learning Research, 12(85), 2825–2830.
+- Seabold, S., & Perktold, J. (2010). Statsmodels: Econometric and statistical modeling with Python. In S. van der Walt & J. Millman (Eds.), Proceedings of the 9th Python in Science Conference (pp. 92–96). https://doi.org/10.25080/Majora-92bf1922-011
+- Waskom, M. (2021). seaborn: Statistical data visualization. Journal of Open Source Software, 6(60), 3021. https://doi.org/10.21105/joss.03021
