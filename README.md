@@ -1,4 +1,4 @@
-# HDL Cholesterol, Sex and Glycaemic Control in U.S. Adults: An Analysis of NHANES 2021-2023
+# HDL Cholesterol, Sex and Glycaemic Control in U.S. Adults: An Analysis of NHANES 2021–2023
 
 **LSABD group project · Group 14 · academic year 2026–2027**
 Maxence Declerck, Janne Ducatteeuw, Rune Struylaart, Xena Wauters
@@ -43,21 +43,16 @@ repository holds the code that produces them.
 
 ```
 .
-├── README.md                                   ← this file
-├── NHANES_project_v2.ipynb                     ← annotated notebook (all four parts)
-├── requirements.txt                            ← Python packages and versions
-└── data/                                       ← not included, see "Data"
-    ├── NHANES_20212023_merged_filtered 1.csv   ← raw merged dataset (input)
-    └── NHANES_20212023_codebook_filtered 1.csv ← codebook (input)
-```
-
-Files created when the notebook is run:
-
-```
-├── nhanes_clean.csv            ← complete cases (n = 2,801), used only for quality control
-├── nhanes_clean_na.csv         ← preprocessed dataset with missing values (11,933 × 159), used in Parts 2–4
-├── diabetes_model.joblib       ← final prediction model (Part 4)
-└── fig1_qc.png … fig4_prediction.png   ← report figures (300 dpi)
+├── README.md                                 ← this file
+├── NHANES_groupproject_14.ipynb              ← annotated notebook (all four parts)
+│
+├── NHANES_20212023_merged_filtered 1.csv     ← input: merged NHANES dataset
+├── NHANES_20212023_codebook_filtered 1.csv   ← input: codebook
+│
+├── nhanes_clean.csv                          ← Part 1 output: complete cases (QC only)
+├── nhanes_clean_na.csv                       ← Part 1 output: with missing values (Parts 2–4)
+├── diabetes_model.joblib                     ← Part 4 output: final prediction model
+└── fig1_qc.png … fig4_prediction.png         ← report figures (300 dpi)
 ```
 
 ---
@@ -108,22 +103,6 @@ block-wise pattern of missing values.
 | scikit-learn | 1.7.2 | PCA, t-SNE, pipelines, logistic regression, random forest, cross-validation, metrics |
 | umap-learn | 0.6.0 | UMAP (Part 1) |
 | joblib | (installed with scikit-learn) | Saving the final model (Part 4) |
-
-
-## How to run
-
-1. Clone or download this repository.
-2. Put the two input CSV files in the same folder as `NHANES_project_v2.ipynb`.
-3. Install the packages (see above).
-4. Open the notebook in JupyterLab: `jupyter lab NHANES_project_v2.ipynb`.
-5. Run all cells **from top to bottom** (*Kernel → Restart Kernel and Run All Cells*).
-
-**Order matters:** Part 1 creates `nhanes_clean.csv` and `nhanes_clean_na.csv`, which
-Parts 2–4 read. Each later part reloads its data from these files, so Parts 2, 3 and 4
-can also be run on their own **after Part 1 has been run once**.
-
-**Run time:** a few minutes on a standard laptop. The slowest steps are t-SNE/UMAP
-(Part 1) and the random-forest grid search (Part 4).
 
 ---
 
